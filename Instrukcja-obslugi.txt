@@ -1,0 +1,94 @@
+HUION TABLET MANAGER 1.0.0 — INSTRUKCJA OBSŁUGI
+
+1. Pierwsze uruchomienie
+Huion Tablet Manager służy do konfiguracji Kamvas Pro 20 (GT1901) w GNOME. Podłącz przewód obrazu oraz USB. Panel uruchamiaj jako zwykły użytkownik, bez sudo. Sterownik DIGImend i oryginalne ustawienia GNOME pozostają bez zmian. Backendami można zarządzać w zakładce Tablet, w sekcji Obsługa urządzenia.
+
+2. Tablet — wybór monitora
+Tablet ekranowy jest jednocześnie monitorem i urządzeniem wskazującym. Wybór monitora określa, gdzie pióro steruje kursorem, a nie gdzie komputer wyświetla obraz.
+
+• Własny ekran tabletu: najlepszy wybór do pisania i rysowania bezpośrednio na ekranie Kamvas. Kliknij Przypisz.
+• Inny monitor: pozwala używać Kamvas jak zwykłego tabletu graficznego, patrząc na drugi ekran.
+• Wszystkie monitory: obszar tabletu może odpowiadać całemu pulpitowi. Przy dwóch ekranach obok siebie utrudnia to precyzyjne pisanie.
+
+Przy powielaniu obrazu różnica może być niewidoczna. Po zmianie połączeń kliknij Odśwież monitory.
+
+3. Mapowanie
+Opcje dodatkowe znajdziesz pod Pokaż więcej ustawień.
+
+Tryb pióra (bezwzględny): dotknięcie lewego górnego rogu tabletu przenosi kursor do lewego górnego rogu przypisanego ekranu. Po podniesieniu pióra i przyłożeniu go w innym miejscu kursor przeskakuje do nowej pozycji. To naturalny tryb pisania i rysowania na ekranie.
+
+Tryb myszy (względny): liczy się kierunek i odległość ruchu, a nie miejsce przyłożenia pióra. Można podnieść pióro, przesunąć je i kontynuować ruch kursora, jak myszą. Przydatne przede wszystkim na tabletach bez ekranu. Działanie tego trybu na GT1901 nie zostało potwierdzone.
+
+Zalecenie dla Kamvas: tryb pióra.
+
+4. Proporcje i orientacja
+Zachowaj proporcje: zapobiega różnej skali ruchu w poziomie i pionie, gdy proporcje tabletu i przypisanego ekranu są inne. Bez tej opcji okrąg może stać się elipsą. Z opcją część powierzchni tabletu może pozostać niewykorzystana. Przy ekranie Kamvas 16:9 i mapowaniu na jego własny ekran zwykle nie trzeba jej włączać.
+
+Tryb leworęczny: służy do zmiany orientacji współrzędnych, zwykle przy fizycznym obróceniu tabletu o 180°. Nie zamienia automatycznie funkcji wszystkich przycisków. Na ekranowym Kamvas zwykle pozostaw go wyłączony. Obsługa tej opcji zależy od GNOME i sterownika; nie została potwierdzona na GT1901.
+
+5. Pióro — krzywa nacisku
+Oś pozioma wykresu oznacza nacisk wejściowy, a pionowa nacisk przekazywany aplikacji. Przekątna oznacza reakcję liniową: np. 50% wejścia odpowiada 50% wyjścia.
+
+Krzywa powyżej przekątnej daje mocniejszą reakcję przy lekkim nacisku — przydatne do pisania bez mocnego dociskania pióra. Krzywa poniżej przekątnej daje delikatniejszą reakcję — przydatne do cienkich linii i precyzyjnego rysowania.
+
+Przeciągnij dwa punkty kontrolne lub wpisz ich współrzędne 0–100. Punkty sterują kształtem krzywej, nie są punktami pomiarowymi. Zmiany zapisują się w GNOME; przeciąganie zatwierdza się po puszczeniu punktu. Przywrócenie krzywej liniowej usuwa indywidualną korektę.
+
+W polu testowym narysuj kilka linii, stopniowo zwiększając nacisk. Obserwuj grubość i wskaźnik procentowy. Pole pokazuje nacisk dostarczony przez GNOME, nie surowy odczyt sprzętu. Inne aplikacje mogą dodatkowo stosować własną charakterystykę pędzla.
+
+6. Pióro — przyciski
+Dwa boczne przyciski pióra można przypisać do funkcji myszy, nawigacji, przełączania monitora lub własnego skrótu, zależnie od opcji udostępnionych przez GNOME. Prawy przycisk myszy otwiera menu kontekstowe, środkowy bywa używany do przesuwania płótna. Wstecz i Dalej przydają się w przeglądarce.
+
+Wybierz Własny skrót, otwórz przechwytywanie, naciśnij kombinację i zatwierdź OK. Anuluj pozostawia poprzedni skrót. Zmiana samej funkcji jest stosowana od razu.
+
+7. Przyciski tabletu
+Schemat odpowiada fizycznemu układowi: A–H po lewej, I–P po prawej, od góry do dołu. Kliknij wybrany przycisk i ustaw funkcję. W trybie natywnym Określone przez program pozostawia obsługę aplikacji; Pomoc GNOME pokazuje pomoc systemową; Przełącz monitor zmienia ekran mapowania; Własny skrót wykonuje kombinację klawiszy.
+
+Przykłady: Ctrl+Z — cofnięcie, Ctrl+S — zapis, Ctrl+C — kopiowanie, Ctrl+V — wklejanie, Escape — wyjście z trybu lub anulowanie. Działanie zależy od aktywnej aplikacji. Zmiana funkcji jest natychmiastowa; przechwycony skrót zatwierdź OK. OK w oknie przycisku zamyka okno, nie cofa wcześniejszych zmian.
+
+8. Paski — uruchomienie i ustawienia
+Oba paski wysyłają identyczne raporty HID, dlatego mają wspólną konfigurację. Nie można obecnie przypisać osobnej funkcji każdemu z nich.
+
+Uruchom backend w zakładce Tablet. Alternatywnie w osobnym terminalu (przykład dla plików w Pobrane):
+
+sudo python3 ~/Pobrane/huion-strip-backend.py "${XDG_CONFIG_HOME:-$HOME/.config}/huion-tablet-manager/strips.json"
+
+Pozostaw terminal otwarty. Ctrl+C kończy obsługę. Proces automatycznie wykrywa ponowne podłączenie USB.
+
+Obsługa pasków — włącza lub wyłącza generowanie działań. Odwróć kierunek — zamienia reakcję na ruch w przeciwnych kierunkach. Czułość 1–5 — liczba kroków generowanych przy zmianie położenia palca; większa wartość oznacza szybszą reakcję, nie większą dokładność czujnika. Kliknij Zastosuj, aby zapisać zmiany. Przywróć domyślne od razu zapisuje ustawienia fabryczne programu.
+
+9. Paski — gotowe funkcje
+• Przewijanie pionowe: dokumenty, strony WWW, listy.
+• Przewijanie poziome: szerokie arkusze Calc, osie czasu.
+• Powiększanie / pomniejszanie: wysyła Ctrl+kółko myszy; działa w programach obsługujących ten gest.
+• Rozmiar pędzla: wysyła klawisze [ i ]; przydatne np. w programach graficznych z takim przypisaniem.
+• Głośność: reguluje dźwięk systemowy.
+• Przełączanie kart: Ctrl+Tab i Ctrl+Shift+Tab, np. w przeglądarce.
+• Brak działania: paski nie wykonują żadnej funkcji.
+• Własne skróty: pozwalają przypisać dowolne obsługiwane kombinacje do obu kierunków ruchu.
+
+10. Paski — własne skróty w praktyce
+Wybierz Własne skróty, kliknij Przechwyć przy każdym kierunku, naciśnij kombinację i zatwierdź OK. Następnie kliknij Zastosuj. Kierunek dodatni i ujemny odpowiadają przeciwnym ruchom palca; w razie potrzeby użyj Odwróć kierunek.
+
+Przykładowe pary skrótów (dodatni / ujemny):
+• Ctrl+Z / Ctrl+Shift+Z — cofanie i ponawianie zapisów, np. na cyfrowej tablicy.
+• Page Up / Page Down — poprzedni i następny slajd w pokazie prezentacji lub przewijanie stron.
+• Ctrl+Page Up / Ctrl+Page Down — przełączanie arkuszy Calc.
+• Lewo / Prawo — przesuwanie pozycji filmu w odtwarzaczach obsługujących te klawisze.
+• Super+Page Up / Super+Page Down — przełączanie obszarów roboczych GNOME, jeśli tak skonfigurowano system.
+• Własne klawisze programu graficznego — zmiana krycia pędzla, obrót płótna lub zmiana klatki animacji.
+
+Skróty zależą od aktywnej aplikacji i jej konfiguracji. Sprawdź je najpierw na klawiaturze. Program obecnie powtarza skrót podczas przesuwania palca, dlatego do cofania operacji lub zmiany slajdów zacznij od czułości 1 i krótkich ruchów. Tryb pojedynczy wykonuje jedną czynność na gest. Profile automatyczne dla poszczególnych aplikacji również nie są jeszcze dostępne.
+
+11. Rozwiązywanie problemów i kopie ustawień
+Jeżeli tablet nie reaguje, sprawdź USB, najlepiej bezpośredni port USB 3.0, oraz komunikat o podłączeniu. Jeżeli kursor trafia na inny ekran, odśwież monitory i przypisz własny ekran. Jeśli paski nie działają, sprawdź, czy proces obsługi jest uruchomiony, czy obsługa jest włączona i czy kliknięto Zastosuj.
+
+Przed pierwszą zmianą ustawień GNOME w każdej sesji panel zapisuje kopię dconf w katalogu wskazanym w Informacjach. Konfiguracja pasków znajduje się osobno w strips.json. Kopia dconf nie obejmuje tego pliku. Automatyczne przywracanie kopii nie jest jeszcze dostępne. Oryginalne panele GNOME pozostają dostępne i współdzielą ustawienia tabletu z tym programem.
+
+12. Rozszerzone funkcje przycisków
+Wybierz funkcję z listy. Skrót klawiaturowy odsłania pole przechwytywania. Kliknięcia myszy są krótkimi kliknięciami po zwolnieniu modyfikatorów, nie przeciąganiem. Wstecz i Dalej wysyłają boczne przyciski myszy. Zmiana monitora przechodzi kolejno przez aktywne ekrany i wszystkie monitory. Zmiana trybu pasków przełącza gotowe tryby, bez własnych skrótów i trybu Brak działania. Funkcje monitora i pasków wymagają działającego panelu w tle. Określone przez program jest dostępne tylko w trybie natywnym. W podglądzie kliknij Zmień przypisania, aby otworzyć zakładkę Przyciski na aktualnie wyświetlanej warstwie.
+
+13. Profile ustawień
+Profile ustawień pozwalają zapisać bieżącą konfigurację tabletu, pióra, przycisków i zapisanych pasków. Najpierw kliknij Zastosuj w zakładce Paski, następnie w zakładce Tablet rozwiń Zarządzaj zapisanymi profilami i wybierz Utwórz w wierszu Zapisz jako nowy profil. Podaj nazwę, np. GIMP lub LibreOffice. Zapisz w wierszu Zmień ustawienia aktywnego profilu aktualizuje aktywny profil, a nie pozycję wybraną na liście. Zmień nazwę i Usuń dotyczą profilu wybranego na liście. Zastosuj profil wczytuje wybraną pozycję po potwierdzeniu; niezapisane zmiany zostaną zastąpione. Zmiana nazwy nie zmienia identyfikatora. Usunięcie profilu nie zmienia bieżących ustawień. Profile są lokalne, w profiles.json. Import i eksport dotyczą pojedynczego profilu JSON. Import nie aktywuje profilu. Gotowe szablony zachowują ustawienia monitora i pióra, zmieniają przyciski i paski; przed utworzeniem wybierz Podgląd, aby zobaczyć funkcje A–P, paski i źródło. Skróty zależą od wersji aplikacji i wymagają sprawdzenia praktycznego. Przyciski zapisu i zastosowania są nieaktywne, gdy nie mają nic do zmiany. Skróty przełączania profili są dostępne w warstwie zarządzania profilami.
+
+14. Warstwy pasków i zarządzanie profilami
+Warstwa oznaczona jako globalna jest wspólna dla wszystkich profili. Ustaw w niej przełączanie profili, aby zawsze móc wrócić. Zamiana warstw obejmuje przyciski i paski. W podglądzie wybierz osobno konfigurację przycisków lub pasków. Firefox może inaczej interpretować przewijanie przy wciśniętym Shift; Calc obsługuje je poprawnie.

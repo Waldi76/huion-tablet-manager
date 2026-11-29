@@ -1,0 +1,1292 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "  Zasilanie: "
+msgstr "  Power: "
+
+msgid " (globalna — profile)"
+msgstr " (global — profiles)"
+
+msgid " (odwrócony)"
+msgstr " (reversed)"
+
+msgid " (pojedynczy)"
+msgstr " (single gesture)"
+
+msgid " (zarządzanie profilami)"
+msgstr " (profile management)"
+
+msgid " — niezapisane zmiany"
+msgstr " — unsaved changes"
+
+msgid " — wybierz Zastosuj profil"
+msgstr " — select Apply profile"
+
+msgid " — zapisany"
+msgstr " — saved"
+
+msgid "1. Pierwsze uruchomienie"
+msgstr "1. Getting started"
+
+msgid "10. Paski — własne skróty w praktyce"
+msgstr "10. Strips — custom shortcuts in practice"
+
+msgid "11. Rozwiązywanie problemów i kopie ustawień"
+msgstr "11. Troubleshooting and backups"
+
+msgid "12. Profile ustawień"
+msgstr "13. Settings profiles"
+
+msgid "12. Rozszerzone funkcje przycisków"
+msgstr "12. Extended button functions"
+
+msgid "13. Profile ustawień"
+msgstr "13. Settings profiles"
+
+msgid "14. Warstwy pasków i zarządzanie profilami"
+msgstr "14. Strip layers and profile management"
+
+msgid "2. Tablet — wybór monitora"
+msgstr "2. Tablet — monitor selection"
+
+msgid "3. Mapowanie"
+msgstr "3. Mapping"
+
+msgid "4. Proporcje i orientacja"
+msgstr "4. Aspect ratio and orientation"
+
+msgid "5. Pióro — krzywa nacisku"
+msgstr "5. Pen — pressure curve"
+
+msgid "6. Pióro — przyciski"
+msgstr "6. Pen — buttons"
+
+msgid "7. Przyciski tabletu"
+msgstr "7. Tablet buttons"
+
+msgid "8. Paski — uruchomienie i ustawienia"
+msgstr "8. Strips — startup and settings"
+
+msgid "9. Paski — gotowe funkcje"
+msgstr "9. Strips — preset functions"
+
+msgid ": usługa "
+msgstr ": service "
+
+msgid "; czułość 1"
+msgstr "; sensitivity 1"
+
+msgid "; stan: "
+msgstr "; state: "
+
+msgid "; urządzenie wirtualne: "
+msgstr "; virtual device: "
+
+msgid "Aktualna obsługa przycisków"
+msgstr "Current button handling"
+
+msgid "Aktualne przypisanie (niedostępne)"
+msgstr "Current mapping (unavailable)"
+
+msgid "Aktywny profil"
+msgstr "Active profile"
+
+msgid "Aktywny profil: "
+msgstr "Active profile: "
+
+msgid "Aktywowano profil: "
+msgstr "Profile activated: "
+
+msgid "Anulowano przeterminowany skrót"
+msgstr "Expired shortcut cancelled"
+
+msgid "Anuluj"
+msgstr "Cancel"
+
+msgid "Architektura: "
+msgstr "Architecture: "
+
+msgid "Autor, koncepcja i testy"
+msgstr "Author, concept and testing"
+
+msgid "Autorzy"
+msgstr "Authors"
+
+msgid "BACKENDY"
+msgstr "BACKENDS"
+
+msgid "Backend pasków dotykowych"
+msgstr "Touch strip backend"
+
+msgid "Backend przycisków"
+msgstr "Button backend"
+
+msgid "Backend rozszerzony uruchomiony"
+msgstr "Extended backend running"
+
+msgid "Bezpieczeństwo"
+msgstr "Safety"
+
+msgid "Bezwzględne: pozycja"
+msgstr "Absolute: position"
+
+msgid "Biały ekran w pokazie"
+msgstr "White slideshow screen"
+
+msgid "Bieżące niezapisane zmiany (także w formularzu pasków) zostaną zastąpione. Profil: "
+msgstr "Current unsaved changes (including strip settings) will be replaced. Profile: "
+
+msgid "Brak"
+msgstr "None"
+
+msgid "Brak aktywnego profilu"
+msgstr "No active profile"
+
+msgid "Brak danych nacisku"
+msgstr "No pressure data"
+
+msgid "Brak działania"
+msgstr "No action"
+
+msgid "Brak interfejsów HID Huion."
+msgstr "No Huion HID interfaces."
+
+msgid "Brak konfiguracji pasków"
+msgstr "Missing strip configuration"
+
+msgid "Brak pliku "
+msgstr "Missing file "
+
+msgid "Brak pliku konfiguracji — paski wyłączone"
+msgstr "Configuration file missing — strips disabled"
+
+msgid "Brak skrótu"
+msgstr "No shortcut"
+
+msgid "Brak wykrytych urządzeń wejściowych Huion."
+msgstr "No Huion input devices detected."
+
+msgid "Brak zapisanych profili. Utwórz profil w zakładce Tablet."
+msgstr "No saved profiles. Create one in the Tablet tab."
+
+msgid "Błąd HID:"
+msgstr "HID error:"
+
+msgid "Ciągły"
+msgstr "Continuous"
+
+msgid "Cofnij"
+msgstr "Undo"
+
+msgid "Cofnij / ponów"
+msgstr "Undo / redo"
+
+msgid "Czarny ekran w pokazie"
+msgstr "Black slideshow screen"
+
+msgid "Czułość"
+msgstr "Sensitivity"
+
+msgid "Dalej"
+msgstr "Forward"
+
+msgid "Data utworzenia"
+msgstr "Created"
+
+msgid "Diagnostyka"
+msgstr "Diagnostics"
+
+msgid "Diagnostyka urządzenia"
+msgstr "Device diagnostics"
+
+msgid "Dodano profil: "
+msgstr "Profile added: "
+
+msgid "Dodatni / ujemny"
+msgstr "Positive / negative"
+
+msgid "Dokumentacja / źródło"
+msgstr "Documentation / source"
+
+msgid "Dokumentacja online – wersja nieustalona"
+msgstr "Online documentation – version unspecified"
+
+msgid "Domyślne"
+msgstr "Default"
+
+msgid "Dopasuj rysunek"
+msgstr "Fit drawing"
+
+msgid "Dopasuj stronę"
+msgstr "Fit page"
+
+msgid "Dotyczy profilu wybranego na liście"
+msgstr "Applies to the selected profile"
+
+msgid "Drugi przycisk"
+msgstr "Second button"
+
+msgid "Dwa boczne przyciski pióra można przypisać do funkcji myszy, nawigacji, przełączania monitora lub własnego skrótu, zależnie od opcji udostępnionych przez GNOME. Prawy przycisk myszy otwiera menu kontekstowe, środkowy bywa używany do przesuwania płótna. Wstecz i Dalej przydają się w przeglądarce.\n\nWybierz Własny skrót, otwórz przechwytywanie, naciśnij kombinację i zatwierdź OK. Anuluj pozostawia poprzedni skrót. Zmiana samej funkcji jest stosowana od razu."
+msgstr "The two side buttons can be assigned mouse functions, navigation, monitor switching or custom shortcuts, depending on GNOME support. Right click opens context menus; middle click often pans the canvas. Back and Forward are useful in browsers.\n\nChoose Custom shortcut, capture a combination and confirm with OK. Cancel keeps the previous shortcut. Changing the function itself takes effect immediately."
+
+msgid "Edytuj komórkę"
+msgstr "Edit cell"
+
+msgid "Ekran, na którym pióro steruje kursorem."
+msgstr "Display on which the pen controls the cursor."
+
+msgid "Eksport profilu"
+msgstr "Export profile"
+
+msgid "Eksportuj"
+msgstr "Export"
+
+msgid "Eksportuj wybrany profil"
+msgstr "Export selected profile"
+
+msgid "Elipsa"
+msgstr "Ellipse"
+
+msgid "Eliptyczne zaznaczenie"
+msgstr "Ellipse selection"
+
+msgid "Format GNOME, np. &lt;Control&gt;z lub &lt;Control&gt;&lt;Shift&gt;z. Skróty dotyczą obu pasków."
+msgstr "GNOME format, e.g. &lt;Control&gt;z or &lt;Control&gt;&lt;Shift&gt;z. Shortcuts apply to both strips."
+
+msgid "Funkcja"
+msgstr "Action"
+
+msgid "Funkcja przycisku"
+msgstr "Button action"
+
+msgid "Funkcje A–P, paski i źródło dokumentacji"
+msgstr "Functions A–P, strips and documentation source"
+
+msgid "GNOME odrzucił "
+msgstr "GNOME rejected "
+
+msgid "GNOME odrzucił wartość"
+msgstr "GNOME rejected the value"
+
+msgid "GNOME — backend rozszerzony nie jest uruchomiony"
+msgstr "GNOME — extended backend is not running"
+
+msgid "Gotowe szablony"
+msgstr "Ready-made templates"
+
+msgid "Gumka"
+msgstr "Eraser"
+
+msgid "Głośność"
+msgstr "Volume"
+
+msgid "Huion Tablet Manager służy do konfiguracji Kamvas Pro 20 (GT1901) w GNOME. Podłącz przewód obrazu oraz USB. Panel uruchamiaj jako zwykły użytkownik, bez sudo. Sterownik DIGImend i oryginalne ustawienia GNOME pozostają bez zmian. Backendami można zarządzać w zakładce Tablet, w sekcji Obsługa urządzenia."
+msgstr "Huion Tablet Manager configures the Kamvas Pro 20 (GT1901) in GNOME. Connect the video and USB cables. Run the panel as a regular user, without sudo. DIGImend and the original GNOME settings remain unchanged. Manage backends under Tablet, Device handling."
+
+msgid "Huion Tablet Manager — raport diagnostyczny"
+msgstr "Huion Tablet Manager — diagnostic report"
+
+msgid "INTERFEJSY HID"
+msgstr "HID INTERFACES"
+
+msgid "Import profilu"
+msgstr "Import profile"
+
+msgid "Importuj"
+msgstr "Import"
+
+msgid "Importuj profil"
+msgstr "Import profile"
+
+msgid "Importuj profil z pliku"
+msgstr "Import profile from file"
+
+msgid "Informacje"
+msgstr "About"
+
+msgid "Instrukcja obsługi"
+msgstr "User guide"
+
+msgid "Jasność ekranu"
+msgstr "Screen brightness"
+
+msgid "Jeżeli tablet nie reaguje, sprawdź USB, najlepiej bezpośredni port USB 3.0, oraz komunikat o podłączeniu. Jeżeli kursor trafia na inny ekran, odśwież monitory i przypisz własny ekran. Jeśli paski nie działają, sprawdź, czy proces obsługi jest uruchomiony, czy obsługa jest włączona i czy kliknięto Zastosuj.\n\nPrzed pierwszą zmianą ustawień GNOME w każdej sesji panel zapisuje kopię dconf w katalogu wskazanym w Informacjach. Konfiguracja pasków znajduje się osobno w strips.json. Kopia dconf nie obejmuje tego pliku. Automatyczne przywracanie kopii nie jest jeszcze dostępne. Oryginalne panele GNOME pozostają dostępne i współdzielą ustawienia tabletu z tym programem."
+msgstr "If the tablet does not respond, check USB (preferably a direct USB 3.0 port) and the connection status. If the pointer maps to the wrong display, refresh monitors and assign the tablet display. If strips fail, check that the backend is running, strips are enabled and Apply was clicked.\n\nBefore the first GNOME settings change in each session, the panel saves a dconf backup in the directory shown in About. Strip configuration is stored separately in strips.json and is not included in the dconf backup. Automatic restoration is not yet available. Original GNOME panels remain available and share tablet settings."
+
+msgid "Jądro: "
+msgstr "Kernel: "
+
+msgid "Kamvas GT1901 — odłączony"
+msgstr "Kamvas GT1901 — disconnected"
+
+msgid "Kamvas GT1901 — podłączony"
+msgstr "Kamvas GT1901 — connected"
+
+msgid "Katalog kopii"
+msgstr "Backup directory"
+
+msgid "Kierunek dodatni"
+msgstr "Positive direction"
+
+msgid "Kierunek ujemny"
+msgstr "Negative direction"
+
+msgid "Kliknij Odśwież, aby zebrać informacje."
+msgstr "Click Refresh to collect information."
+
+msgid "Kliknij przycisk na schemacie. Jedna warstwa służy do zarządzania profilami."
+msgstr "Click a button on the diagram. One layer is reserved for profile management."
+
+msgid "Kolejka pełna — pominięto"
+msgstr "Queue full — skipped"
+
+msgid "Kolory domyślne"
+msgstr "Default colors"
+
+msgid "Konfiguracja niedostępna:"
+msgstr "Configuration unavailable:"
+
+msgid "Konfiguracja przycisków"
+msgstr "Button configuration"
+
+msgid "Konfiguracja testowa:"
+msgstr "Configuration:"
+
+msgid "Kopiuj"
+msgstr "Copy"
+
+msgid "Kopiuj raport"
+msgstr "Copy report"
+
+msgid "Krycie pędzla (własne skróty)"
+msgstr "Brush opacity (custom shortcuts)"
+
+msgid "Kursywa"
+msgstr "Italic"
+
+msgid "Lewy Alt"
+msgstr "Left Alt"
+
+msgid "Lewy przycisk myszy"
+msgstr "Left mouse button"
+
+msgid "Liczba kroków na zmianę położenia palca"
+msgstr "Number of steps per finger position change"
+
+msgid "Lista społeczności z 7.01.2025 (wersja nieustalona)"
+msgstr "Community list dated 7 January 2025 (version unspecified)"
+
+msgid "Menu programu"
+msgstr "Application menu"
+
+msgid "Monitor"
+msgstr "Monitor"
+
+msgid "Nacisk"
+msgstr "Pressure"
+
+msgid "Nacisk fizyczny →"
+msgstr "Physical pressure →"
+
+msgid "Nacisk: "
+msgstr "Pressure: "
+
+msgid "Nacisk: 0%"
+msgstr "Pressure: 0%"
+
+msgid "Naciśnij kombinację klawiszy, następnie OK."
+msgstr "Press the key combination, then OK."
+
+msgid "Naciśnij skrót, następnie kliknij OK."
+msgstr "Press the shortcut, then click OK."
+
+msgid "Następna strona"
+msgstr "Next page"
+
+msgid "Następny arkusz"
+msgstr "Next sheet"
+
+msgid "Następny efekt"
+msgstr "Next effect"
+
+msgid "Następny profil"
+msgstr "Next profile"
+
+msgid "Natywny (GNOME)"
+msgstr "Native (GNOME)"
+
+msgid "Nazwa profilu"
+msgstr "Profile name"
+
+msgid "Nie jest przypisany do konkretnej aplikacji. Do odręcznych notatek wybierz Xournal++."
+msgstr "Not tied to a specific application. Choose Xournal++ for handwritten notes."
+
+msgid "Nie można odczytać monitorów Mutter"
+msgstr "Cannot read Mutter displays"
+
+msgid "Nie można odczytać profili. Plik pozostawiono bez zmian: "
+msgstr "Cannot read profiles. File left unchanged: "
+
+msgid "Nie można sprawdzić stanu usługi"
+msgstr "Cannot check service status"
+
+msgid "Nie udało się zebrać raportu: "
+msgstr "Could not collect report: "
+
+msgid "Nie wykryto urządzenia USB Huion."
+msgstr "No Huion USB device detected."
+
+msgid "Nie znaleziono jednoznacznie ekranu Kamvas."
+msgstr "Could not uniquely identify the Kamvas display."
+
+msgid "Niedostępne"
+msgstr "Unavailable"
+
+msgid "Nieobsługiwany format profilu"
+msgstr "Unsupported profile format"
+
+msgid "Nieobsługiwany format skrótu"
+msgstr "Unsupported shortcut format"
+
+msgid "Nieobsługiwany klawisz"
+msgstr "Unsupported key"
+
+msgid "Nieobsługiwany klawisz lub modyfikator"
+msgstr "Unsupported key or modifier"
+
+msgid "Nieprawidłowa konfiguracja pasków"
+msgstr "Invalid strip configuration"
+
+msgid "Nieprawidłowa nazwa"
+msgstr "Invalid name"
+
+msgid "Nieprawidłowa warstwa"
+msgstr "Invalid layer"
+
+msgid "Nieprawidłowa warstwa pasków"
+msgstr "Invalid strip layer"
+
+msgid "Nieprawidłowa warstwa profili"
+msgstr "Invalid profile layer"
+
+msgid "Nieprawidłowa wartość: "
+msgstr "Invalid value: "
+
+msgid "Nieprawidłowe przypisanie"
+msgstr "Invalid assignment"
+
+msgid "Nieprawidłowe skróty"
+msgstr "Invalid shortcuts"
+
+msgid "Nieprawidłowe ustawienia pasków"
+msgstr "Invalid strip settings"
+
+msgid "Nieprawidłowe warstwy"
+msgstr "Invalid layers"
+
+msgid "Nieprawidłowe warstwy pasków"
+msgstr "Invalid strip layers"
+
+msgid "Nieprawidłowy format profili"
+msgstr "Invalid profile format"
+
+msgid "Nieprawidłowy przycisk"
+msgstr "Invalid button"
+
+msgid "Nieprzypisane przyciski nie działają w tym trybie. Ctrl+C kończy."
+msgstr "Unassigned buttons do not work in this mode. Ctrl+C stops the backend."
+
+msgid "Nieprzypisany"
+msgstr "Unassigned"
+
+msgid "Nieuruchomiony"
+msgstr "Not running"
+
+msgid "Nieznany model"
+msgstr "Unknown model"
+
+msgid "Nowa strona"
+msgstr "New page"
+
+msgid "Nowy profil"
+msgstr "New profile"
+
+msgid "Oba paski mają wspólną konfigurację. Wybierz warstwę i zastosuj jej ustawienia przed zmianą warstwy."
+msgstr "Both strips share a configuration. Select a layer and apply its settings before switching layers."
+
+msgid "Oba paski wysyłają identyczne raporty HID, dlatego mają wspólną konfigurację. Nie można obecnie przypisać osobnej funkcji każdemu z nich.\n\nUruchom backend w zakładce Tablet. Alternatywnie w osobnym terminalu (przykład dla plików w Pobrane):\n\nsudo python3 ~/Pobrane/huion-strip-backend.py \"${XDG_CONFIG_HOME:-$HOME/.config}/huion-tablet-manager/strips.json\"\n\nPozostaw terminal otwarty. Ctrl+C kończy obsługę. Proces automatycznie wykrywa ponowne podłączenie USB.\n\nObsługa pasków — włącza lub wyłącza generowanie działań. Odwróć kierunek — zamienia reakcję na ruch w przeciwnych kierunkach. Czułość 1–5 — liczba kroków generowanych przy zmianie położenia palca; większa wartość oznacza szybszą reakcję, nie większą dokładność czujnika. Kliknij Zastosuj, aby zapisać zmiany. Przywróć domyślne od razu zapisuje ustawienia fabryczne programu."
+msgstr "Both strips send identical HID reports and share a configuration. Separate functions cannot currently be assigned to each strip.\n\nStart the backend from the Tablet tab. Alternatively, for unpacked files in Downloads, run:\n\nsudo python3 ~/Downloads/huion-strip-backend.py \"${XDG_CONFIG_HOME:-$HOME/.config}/huion-tablet-manager/strips.json\"\n\nKeep the terminal open; Ctrl+C stops the backend. USB reconnection is detected automatically.\n\nEnable strips controls action generation. Reverse direction swaps responses. Sensitivity 1–5 controls steps per finger movement, not sensor accuracy. Click Apply to save. Reset defaults saves factory settings immediately."
+
+msgid "Obrót płótna (własne skróty)"
+msgstr "Canvas rotation (custom shortcuts)"
+
+msgid "Obsługa pasków"
+msgstr "Enable strips"
+
+msgid "Obsługa urządzenia"
+msgstr "Device services"
+
+msgid "Oczekiwanie na autoryzację lub zakończenie operacji…"
+msgstr "Waiting for authorization or completion…"
+
+msgid "Odręczne zaznaczenie"
+msgstr "Free selection"
+
+msgid "Odwróć kierunek"
+msgstr "Reverse direction"
+
+msgid "Odłączono tablet"
+msgstr "Tablet disconnected"
+
+msgid "Odśwież"
+msgstr "Refresh"
+
+msgid "Odśwież monitory"
+msgstr "Refresh monitors"
+
+msgid "Odśwież po podłączeniu tabletu lub zmianie stanu backendów."
+msgstr "Refresh after connecting the tablet or changing backend status."
+
+msgid "Oficjalna karta skrótów (bez numeru wersji)"
+msgstr "Official shortcut reference (version unspecified)"
+
+msgid "Ogranicza zniekształcenia przy różnych proporcjach powierzchni i ekranu."
+msgstr "Reduces distortion when tablet and display aspect ratios differ."
+
+msgid "Ogólny wzorzec"
+msgstr "General template"
+
+msgid "Określone przez program"
+msgstr "Application defined"
+
+msgid "Opcje dodatkowe znajdziesz pod Pokaż więcej ustawień.\n\nTryb pióra (bezwzględny): dotknięcie lewego górnego rogu tabletu przenosi kursor do lewego górnego rogu przypisanego ekranu. Po podniesieniu pióra i przyłożeniu go w innym miejscu kursor przeskakuje do nowej pozycji. To naturalny tryb pisania i rysowania na ekranie.\n\nTryb myszy (względny): liczy się kierunek i odległość ruchu, a nie miejsce przyłożenia pióra. Można podnieść pióro, przesunąć je i kontynuować ruch kursora, jak myszą. Przydatne przede wszystkim na tabletach bez ekranu. Działanie tego trybu na GT1901 nie zostało potwierdzone.\n\nZalecenie dla Kamvas: tryb pióra."
+msgstr "Additional options are under Show more settings.\n\nPen mode (absolute): touching the upper-left corner moves the pointer to the upper-left corner of the assigned display. Lifting and placing the pen elsewhere moves the pointer to that position. This is the natural mode for writing and drawing.\n\nMouse mode (relative): movement direction and distance matter rather than the contact position. Lift and reposition the pen to continue moving the pointer like a mouse. Mainly useful for screenless tablets; support on GT1901 has not been confirmed.\n\nRecommended for Kamvas: pen mode."
+
+msgid "Opcje rzadziej używane w tablecie ekranowym"
+msgstr "Less frequently used pen display options"
+
+msgid "Operacja anulowana"
+msgstr "Operation cancelled"
+
+msgid "Opisy funkcji i przykłady"
+msgstr "Feature descriptions and examples"
+
+msgid "Oryginalne panele GNOME"
+msgstr "Original GNOME panels"
+
+msgid "Ostatnia strona"
+msgstr "Last page"
+
+msgid "Otwórz"
+msgstr "Open"
+
+msgid "Otwórz Huion Tablet Manager"
+msgstr "Open Huion Tablet Manager"
+
+msgid "Ołówek"
+msgstr "Pencil"
+
+msgid "Oś pozioma wykresu oznacza nacisk wejściowy, a pionowa nacisk przekazywany aplikacji. Przekątna oznacza reakcję liniową: np. 50% wejścia odpowiada 50% wyjścia.\n\nKrzywa powyżej przekątnej daje mocniejszą reakcję przy lekkim nacisku — przydatne do pisania bez mocnego dociskania pióra. Krzywa poniżej przekątnej daje delikatniejszą reakcję — przydatne do cienkich linii i precyzyjnego rysowania.\n\nPrzeciągnij dwa punkty kontrolne lub wpisz ich współrzędne 0–100. Punkty sterują kształtem krzywej, nie są punktami pomiarowymi. Zmiany zapisują się w GNOME; przeciąganie zatwierdza się po puszczeniu punktu. Przywrócenie krzywej liniowej usuwa indywidualną korektę.\n\nW polu testowym narysuj kilka linii, stopniowo zwiększając nacisk. Obserwuj grubość i wskaźnik procentowy. Pole pokazuje nacisk dostarczony przez GNOME, nie surowy odczyt sprzętu. Inne aplikacje mogą dodatkowo stosować własną charakterystykę pędzla."
+msgstr "The horizontal axis represents input pressure and the vertical axis output pressure. The diagonal is linear: 50% input gives 50% output.\n\nA curve above the diagonal gives a stronger response to light pressure, useful for writing without pressing hard. Below the diagonal gives a gentler response for fine lines.\n\nDrag the two control points or enter coordinates from 0 to 100. They shape the curve rather than represent measured points. Changes are stored in GNOME; dragging is committed on release. Resetting to linear removes the correction.\n\nDraw lines in the test area with increasing pressure and observe thickness and percentage. The test shows pressure supplied by GNOME, not raw hardware readings. Other applications may apply their own brush curves."
+
+msgid "Pasek dotykowy"
+msgstr "Touch strip"
+
+msgid "Paski"
+msgstr "Strips"
+
+msgid "Paski [ / ] wymagają sprawdzenia w używanej wersji GIMP."
+msgstr "Strip shortcuts [ / ] should be checked in your GIMP version."
+
+msgid "Paski dotykowe"
+msgstr "Touch strips"
+
+msgid "Paski i klawisze pokazu dotyczą aktywnego pokazu slajdów; krótkie gesty, czułość 1."
+msgstr "Strip and slideshow keys apply during a slideshow; use short gestures, sensitivity 1."
+
+msgid "Pełny ekran"
+msgstr "Full screen"
+
+msgid "Pierwsza strona"
+msgstr "First page"
+
+msgid "Pierwszy przycisk"
+msgstr "First button"
+
+msgid "Pióro"
+msgstr "Pen"
+
+msgid "Plik jest za duży"
+msgstr "File is too large"
+
+msgid "Plik konfiguracji"
+msgstr "Configuration file"
+
+msgid "Plik konfiguracji:"
+msgstr "Configuration file:"
+
+msgid "Pobierz kolor"
+msgstr "Color picker"
+
+msgid "Podaj nazwę od 1 do 80 znaków"
+msgstr "Enter a name of 1 to 80 characters"
+
+msgid "Podaj ścieżkę konfiguracji JSON"
+msgstr "Specify the JSON configuration path"
+
+msgid "Podgląd"
+msgstr "Preview"
+
+msgid "Podgląd: "
+msgstr "Preview: "
+
+msgid "Podkreślenie"
+msgstr "Underline"
+
+msgid "Podstawowa"
+msgstr "Base"
+
+msgid "Podwójne kliknięcie"
+msgstr "Double click"
+
+msgid "Podłączono HID:"
+msgstr "HID connected:"
+
+msgid "Pogrubienie"
+msgstr "Bold"
+
+msgid "Pojedynczy"
+msgstr "Single"
+
+msgid "Pokaz od bieżącego slajdu"
+msgstr "Start from current slide"
+
+msgid "Pokaż listę profili"
+msgstr "Show profile list"
+
+msgid "Pokaż okno konfiguracji"
+msgstr "Show configuration window"
+
+msgid "Pokaż przypisania przycisków"
+msgstr "Show button assignments"
+
+msgid "Pokaż więcej ustawień"
+msgstr "Show more settings"
+
+msgid "Pomoc"
+msgstr "Help"
+
+msgid "Pomoc online LibreOffice"
+msgstr "LibreOffice online help"
+
+msgid "Ponowne wykrywanie:"
+msgstr "Detecting again:"
+
+msgid "Ponów"
+msgstr "Redo"
+
+msgid "Poprzedni / następny profil"
+msgstr "Previous / next profile"
+
+msgid "Poprzedni arkusz"
+msgstr "Previous sheet"
+
+msgid "Poprzedni efekt"
+msgstr "Previous effect"
+
+msgid "Poprzedni profil"
+msgstr "Previous profile"
+
+msgid "Poprzednia / następna strona"
+msgstr "Previous / next page"
+
+msgid "Poprzednia strona"
+msgstr "Previous page"
+
+msgid "Potwierdź"
+msgstr "Confirm"
+
+msgid "Powiększ zaznaczenie"
+msgstr "Zoom to selection"
+
+msgid "Powiększanie / pomniejszanie"
+msgstr "Zoom in / out"
+
+msgid "Pozostają bez zmian."
+msgstr "Remain unchanged."
+
+msgid "Położenie bezwzględne lub ruch względny; obsługa zależy od sterownika."
+msgstr "Absolute position or relative movement; support depends on the driver."
+
+msgid "Praca w tle"
+msgstr "Background operation"
+
+msgid "Prawy przycisk myszy"
+msgstr "Right mouse button"
+
+msgid "Proces obsługi odczytuje zmiany automatycznie."
+msgstr "The backend reloads changes automatically."
+
+msgid "Profil o tej nazwie już istnieje"
+msgstr "A profile with this name already exists"
+
+msgid "Profil sprzętowy"
+msgstr "Hardware profile"
+
+msgid "Profil: "
+msgstr "Profile: "
+
+msgid "Profile JSON"
+msgstr "JSON profiles"
+
+msgid "Profile ustawień"
+msgstr "Settings profiles"
+
+msgid "Profile ustawień pozwalają zapisać bieżącą konfigurację tabletu, pióra, przycisków i zapisanych pasków. Najpierw kliknij Zastosuj w zakładce Paski, następnie w zakładce Tablet rozwiń Zarządzaj zapisanymi profilami i wybierz Utwórz w wierszu Zapisz jako nowy profil. Podaj nazwę, np. GIMP lub LibreOffice. Zapisz w wierszu Zmień ustawienia aktywnego profilu aktualizuje aktywny profil, a nie pozycję wybraną na liście. Zmień nazwę i Usuń dotyczą profilu wybranego na liście. Zastosuj profil wczytuje wybraną pozycję po potwierdzeniu; niezapisane zmiany zostaną zastąpione. Zmiana nazwy nie zmienia identyfikatora. Usunięcie profilu nie zmienia bieżących ustawień. Profile są lokalne, w profiles.json. Import i eksport dotyczą pojedynczego profilu JSON. Import nie aktywuje profilu. Gotowe szablony zachowują ustawienia monitora i pióra, zmieniają przyciski i paski; przed utworzeniem wybierz Podgląd, aby zobaczyć funkcje A–P, paski i źródło. Skróty zależą od wersji aplikacji i wymagają sprawdzenia praktycznego. Przyciski zapisu i zastosowania są nieaktywne, gdy nie mają nic do zmiany. Skróty przełączania będą dostępne w kolejnych wersjach."
+msgstr "Profiles save tablet, pen, button and saved strip settings. Apply strip changes first, then expand Manage saved profiles under Tablet and choose Create in Save as new profile. Enter a name such as GIMP or LibreOffice. Save in Update active profile changes the active profile, not the selected list item. Rename and Delete affect the selected profile. Apply profile loads the selected profile after confirmation, replacing unsaved changes. Renaming preserves its identifier; deleting does not change current settings. Profiles are local in profiles.json. Import and export handle one JSON profile; importing does not activate it. Templates preserve monitor and pen settings and change buttons and strips. Preview A–P, strips and sources before creating. Shortcuts depend on application versions and should be tested. Save and Apply are disabled when there is nothing to change. Profile switching is available through the management layer."
+
+msgid "Profile ustawień pozwalają zapisać bieżącą konfigurację tabletu, pióra, przycisków i zapisanych pasków. Najpierw kliknij Zastosuj w zakładce Paski, następnie w zakładce Tablet rozwiń Zarządzaj zapisanymi profilami i wybierz Utwórz w wierszu Zapisz jako nowy profil. Podaj nazwę, np. GIMP lub LibreOffice. Zapisz w wierszu Zmień ustawienia aktywnego profilu aktualizuje aktywny profil, a nie pozycję wybraną na liście. Zmień nazwę i Usuń dotyczą profilu wybranego na liście. Zastosuj profil wczytuje wybraną pozycję po potwierdzeniu; niezapisane zmiany zostaną zastąpione. Zmiana nazwy nie zmienia identyfikatora. Usunięcie profilu nie zmienia bieżących ustawień. Profile są lokalne, w profiles.json. Import i eksport dotyczą pojedynczego profilu JSON. Import nie aktywuje profilu. Gotowe szablony zachowują ustawienia monitora i pióra, zmieniają przyciski i paski; przed utworzeniem wybierz Podgląd, aby zobaczyć funkcje A–P, paski i źródło. Skróty zależą od wersji aplikacji i wymagają sprawdzenia praktycznego. Przyciski zapisu i zastosowania są nieaktywne, gdy nie mają nic do zmiany. Skróty przełączania profili są dostępne w warstwie zarządzania profilami."
+msgstr "Profiles save tablet, pen, button and saved strip settings. Apply strip changes first, then expand Manage saved profiles under Tablet and choose Create in Save as new profile. Enter a name such as GIMP or LibreOffice. Save in Update active profile changes the active profile, not the selected list item. Rename and Delete affect the selected profile. Apply profile loads the selected profile after confirmation, replacing unsaved changes. Renaming preserves its identifier; deleting does not change current settings. Profiles are local in profiles.json. Import and export handle one JSON profile; importing does not activate it. Templates preserve monitor and pen settings and change buttons and strips. Preview A–P, strips and sources before creating. Shortcuts depend on application versions and should be tested. Save and Apply are disabled when there is nothing to change. Profile switching is available through the management layer."
+
+msgid "Prostokąt"
+msgstr "Rectangle"
+
+msgid "Prostokątne zaznaczenie"
+msgstr "Rectangle selection"
+
+msgid "Przechwycono:"
+msgstr "Grabbed:"
+
+msgid "Przechwyć"
+msgstr "Capture"
+
+msgid "Przechwyć skrót"
+msgstr "Capture shortcut"
+
+msgid "Przeciągnij punkty kontrolne lub wpisz wartości 0–100."
+msgstr "Drag control points or enter values from 0 to 100."
+
+msgid "Przed pierwszą zmianą w każdej sesji zapisywana jest kopia dconf."
+msgstr "A dconf backup is saved before the first change in each session."
+
+msgid "Przestrzenie robocze (własne skróty)"
+msgstr "Workspaces (custom shortcuts)"
+
+msgid "Przesuwanie"
+msgstr "Pan"
+
+msgid "Przesuń"
+msgstr "Move"
+
+msgid "Przewijanie pionowe"
+msgstr "Vertical scrolling"
+
+msgid "Przewijanie poziome"
+msgstr "Horizontal scrolling"
+
+msgid "Przełączanie kart"
+msgstr "Switch tabs"
+
+msgid "Przycisk "
+msgstr "Button "
+
+msgid "Przyciski"
+msgstr "Buttons"
+
+msgid "Przyciski A–P"
+msgstr "Buttons A–P"
+
+msgid "Przypisania przycisków"
+msgstr "Button assignments"
+
+msgid "Przypisz"
+msgstr "Assign"
+
+msgid "Przytrzymaj modyfikatory, aby zobaczyć inną warstwę. Esc — zamknij."
+msgstr "Hold modifiers to view another layer. Esc closes the window."
+
+msgid "Przywróć domyślne"
+msgstr "Restore defaults"
+
+msgid "Przywróć liniową krzywą"
+msgstr "Reset linear curve"
+
+msgid "Punkt 1 — X"
+msgstr "Point 1 — X"
+
+msgid "Punkt 1 — Y"
+msgstr "Point 1 — Y"
+
+msgid "Punkt 2 — X"
+msgstr "Point 2 — X"
+
+msgid "Punkt 2 — Y"
+msgstr "Point 2 — Y"
+
+msgid "Pędzel"
+msgstr "Brush"
+
+msgid "Raport diagnostyczny"
+msgstr "Diagnostic report"
+
+msgid "Raport nie zawiera numerów seryjnych, konfiguracji skrótów ani danych profili."
+msgstr "The report contains no serial numbers, shortcut configuration or profile data."
+
+msgid "Raport skopiowany"
+msgstr "Report copied"
+
+msgid "Raport tylko do odczytu. Nie zmienia ustawień ani sterowników."
+msgstr "Read-only report. Does not change settings or drivers."
+
+msgid "Raport zapisany"
+msgstr "Report saved"
+
+msgid "Rozmiar pędzla ([ / ])"
+msgstr "Brush size ([ / ])"
+
+msgid "Rozpocznij pokaz"
+msgstr "Start slideshow"
+
+msgid "Rozszerzona — tablet odłączony"
+msgstr "Extended — tablet disconnected"
+
+msgid "Rozszerzone przypisania"
+msgstr "Extended assignments"
+
+msgid "Rozszerzony (8 warstw)"
+msgstr "Extended (8 layers)"
+
+msgid "Rysuj piórem. Wskaźnik pokazuje nacisk przekazany aplikacji przez GNOME."
+msgstr "Draw with the pen. The indicator shows pressure delivered by GNOME."
+
+msgid "STEROWNIK"
+msgstr "DRIVER"
+
+msgid "SYSTEM"
+msgstr "SYSTEM"
+
+msgid "Schemat odpowiada fizycznemu układowi: A–H po lewej, I–P po prawej, od góry do dołu. Kliknij wybrany przycisk i ustaw funkcję. W trybie natywnym Określone przez program pozostawia obsługę aplikacji; Pomoc GNOME pokazuje pomoc systemową; Przełącz monitor zmienia ekran mapowania; Własny skrót wykonuje kombinację klawiszy.\n\nPrzykłady: Ctrl+Z — cofnięcie, Ctrl+S — zapis, Ctrl+C — kopiowanie, Ctrl+V — wklejanie, Escape — wyjście z trybu lub anulowanie. Działanie zależy od aktywnej aplikacji. Zmiana funkcji jest natychmiastowa; przechwycony skrót zatwierdź OK. OK w oknie przycisku zamyka okno, nie cofa wcześniejszych zmian."
+msgstr "The layout matches the hardware: A–H on the left, I–P on the right, top to bottom. Click a button to assign a function. In native mode, Application defined leaves handling to the application; GNOME help shows system help; Switch monitor changes mapping; Custom shortcut sends a key combination.\n\nExamples: Ctrl+Z undo, Ctrl+S save, Ctrl+C copy, Ctrl+V paste, Escape cancel or exit a mode. Behavior depends on the active application. Function changes are immediate; confirm captured shortcuts with OK. OK closes the button dialog without reverting earlier changes."
+
+msgid "Sesja: "
+msgstr "Session: "
+
+msgid "Skrót klawiaturowy"
+msgstr "Keyboard shortcut"
+
+msgid "Skróty domyślne mogą zależeć od konfiguracji systemu."
+msgstr "Default shortcuts may depend on system configuration."
+
+msgid "Skróty wyjściowe; sprawdź ustawienia Krita."
+msgstr "Starting shortcuts; check your Krita settings."
+
+msgid "Skróty zależą od aplikacji; ponawianie pozostawiono wolne."
+msgstr "Shortcuts depend on the application; redo is left unassigned."
+
+msgid "Sprawdź przypisania"
+msgstr "Review assignments"
+
+msgid "Sprawdź skróty i gest Ctrl+kółko w swojej wersji."
+msgstr "Check shortcuts and Ctrl+wheel in your version."
+
+msgid "Szablon"
+msgstr "Template"
+
+msgid "Tablet ekranowy jest jednocześnie monitorem i urządzeniem wskazującym. Wybór monitora określa, gdzie pióro steruje kursorem, a nie gdzie komputer wyświetla obraz.\n\n• Własny ekran tabletu: najlepszy wybór do pisania i rysowania bezpośrednio na ekranie Kamvas. Kliknij Przypisz.\n• Inny monitor: pozwala używać Kamvas jak zwykłego tabletu graficznego, patrząc na drugi ekran.\n• Wszystkie monitory: obszar tabletu może odpowiadać całemu pulpitowi. Przy dwóch ekranach obok siebie utrudnia to precyzyjne pisanie.\n\nPrzy powielaniu obrazu różnica może być niewidoczna. Po zmianie połączeń kliknij Odśwież monitory."
+msgstr "A pen display is both a monitor and a pointing device. Monitor selection determines where the pen controls the pointer, not where the computer displays the image.\n\n• Tablet display: best for writing and drawing directly on the Kamvas. Click Assign.\n• Another monitor: use the Kamvas like a screenless tablet while looking at another screen.\n• All monitors: the tablet area can cover the entire desktop, making precise writing harder with side-by-side screens.\n\nWith mirrored displays the difference may not be visible. Refresh monitors after changing connections."
+
+msgid "Tablet odłączony — podłącz kabel USB"
+msgstr "Tablet disconnected — connect USB"
+
+msgid "Tablica szkolna"
+msgstr "Classroom whiteboard"
+
+msgid "Tekst"
+msgstr "Text"
+
+msgid "Test pióra"
+msgstr "Pen test"
+
+msgid "Tryb gestu"
+msgstr "Gesture mode"
+
+msgid "Tryb gumki"
+msgstr "Eraser mode"
+
+msgid "Tryb leworęczny"
+msgstr "Left-handed mode"
+
+msgid "Tryb mapowania"
+msgstr "Mapping mode"
+
+msgid "Tryb myszy"
+msgstr "Mouse mode"
+
+msgid "Tryb pióra"
+msgstr "Pen mode"
+
+msgid "Tryb prezentacji"
+msgstr "Presentation mode"
+
+msgid "URZĄDZENIA WEJŚCIOWE"
+msgstr "INPUT DEVICES"
+
+msgid "Układ fizyczny tabletu — widok od przodu"
+msgstr "Physical tablet layout — front view"
+
+msgid "Układ przycisków"
+msgstr "Button layout"
+
+msgid "Uniwersalny"
+msgstr "General purpose"
+
+msgid "Uruchamianie wymaga autoryzacji administratora. Zamknięcie panelu nie zatrzymuje obsługi."
+msgstr "Starting requires administrator authorization. Closing the panel does not stop the backends."
+
+msgid "Uruchom"
+msgstr "Start"
+
+msgid "Uruchomiony poza panelem — zatrzymaj w terminalu"
+msgstr "Started outside the panel — stop it in the terminal"
+
+msgid "Uruchomiony z panelu"
+msgstr "Started from the panel"
+
+msgid "Ustaw skrót"
+msgstr "Set shortcut"
+
+msgid "Ustaw skrót klawiaturowy"
+msgstr "Set keyboard shortcut"
+
+msgid "Ustawienia: "
+msgstr "Settings: "
+
+msgid "Ustawienie zablokowane: "
+msgstr "Setting locked: "
+
+msgid "Usunięto profil; bieżące ustawienia pozostają"
+msgstr "Profile deleted; current settings retained"
+
+msgid "Usunąć profil?"
+msgstr "Delete profile?"
+
+msgid "Usuń"
+msgstr "Delete"
+
+msgid "Usuń profil"
+msgstr "Delete profile"
+
+msgid "Usuń zaznaczenie"
+msgstr "Deselect"
+
+msgid "Utwórz"
+msgstr "Create"
+
+msgid "Utwórz niezależny zestaw ustawień"
+msgstr "Create an independent set of settings"
+
+msgid "Utwórz profil"
+msgstr "Create profile"
+
+msgid "Utwórz profil z szablonu"
+msgstr "Create profile from template"
+
+msgid "Utwórz własny profil na podstawie przykładu"
+msgstr "Create your own profile from a template"
+
+msgid "Użytkownik — koncepcja i testy; ChatGPT (OpenAI) — implementacja"
+msgstr "User — concept and testing; ChatGPT (OpenAI) — implementation"
+
+msgid "Warstwa"
+msgstr "Layer"
+
+msgid "Warstwa oznaczona jako globalna jest wspólna dla wszystkich profili. Ustaw w niej przełączanie profili, aby zawsze móc wrócić. Zamiana warstw obejmuje przyciski i paski. W podglądzie wybierz osobno konfigurację przycisków lub pasków. Firefox może inaczej interpretować przewijanie przy wciśniętym Shift; Calc obsługuje je poprawnie."
+msgstr "The global layer is shared by all profiles. Assign profile switching there so you can always return. Swapping layers affects buttons and strips. In the overview, open button or strip configuration separately. Firefox may interpret scrolling with Shift held differently; Calc handles it correctly."
+
+msgid "Warstwa przycisków"
+msgstr "Button layer"
+
+msgid "Warstwy pasków i zarządzanie profilami"
+msgstr "14. Strip layers and profile management"
+
+msgid "Wczytano nowe przypisania"
+msgstr "Loaded new assignments"
+
+msgid "Wczytywanie ustawień"
+msgstr "Loading settings"
+
+msgid "Wersja"
+msgstr "Version"
+
+msgid "Wersja modułu: "
+msgstr "Module version: "
+
+msgid "Wersja: "
+msgstr "Version: "
+
+msgid "Widok ustawień"
+msgstr "Settings view"
+
+msgid "Wklej"
+msgstr "Paste"
+
+msgid "Współpraca przy implementacji"
+msgstr "Implementation collaboration"
+
+msgid "Wstecz"
+msgstr "Back"
+
+msgid "Wszystkie monitory / domyślnie"
+msgstr "All monitors / default"
+
+msgid "Wybierz Własne skróty, kliknij Przechwyć przy każdym kierunku, naciśnij kombinację i zatwierdź OK. Następnie kliknij Zastosuj. Kierunek dodatni i ujemny odpowiadają przeciwnym ruchom palca; w razie potrzeby użyj Odwróć kierunek.\n\nPrzykładowe pary skrótów (dodatni / ujemny):\n• Ctrl+Z / Ctrl+Shift+Z — cofanie i ponawianie zapisów, np. na cyfrowej tablicy.\n• Page Up / Page Down — poprzedni i następny slajd w pokazie prezentacji lub przewijanie stron.\n• Ctrl+Page Up / Ctrl+Page Down — przełączanie arkuszy Calc.\n• Lewo / Prawo — przesuwanie pozycji filmu w odtwarzaczach obsługujących te klawisze.\n• Super+Page Up / Super+Page Down — przełączanie obszarów roboczych GNOME, jeśli tak skonfigurowano system.\n• Własne klawisze programu graficznego — zmiana krycia pędzla, obrót płótna lub zmiana klatki animacji.\n\nSkróty zależą od aktywnej aplikacji i jej konfiguracji. Sprawdź je najpierw na klawiaturze. Program obecnie powtarza skrót podczas przesuwania palca, dlatego do cofania operacji lub zmiany slajdów zacznij od czułości 1 i krótkich ruchów. Tryb pojedynczy wykonuje jedną czynność na gest. Profile automatyczne dla poszczególnych aplikacji również nie są jeszcze dostępne."
+msgstr "Choose Custom shortcuts, capture each direction, confirm with OK and click Apply. Positive and negative directions correspond to opposite finger movements; use Reverse direction if needed.\n\nExamples (positive / negative):\n• Ctrl+Z / Ctrl+Shift+Z — undo and redo, e.g. on a digital whiteboard.\n• Page Up / Page Down — previous and next slide or page scrolling.\n• Ctrl+Page Up / Ctrl+Page Down — switch Calc sheets.\n• Left / Right — seek in supported video players.\n• Super+Page Up / Super+Page Down — GNOME workspace switching if configured.\n• Graphics application shortcuts — brush opacity, canvas rotation or animation frames.\n\nTest shortcuts on the keyboard first. For repeated actions start with sensitivity 1 and short movements. Single-gesture mode performs one action per gesture. Automatic per-application profiles are not yet available."
+
+msgid "Wybierz ekran Kamvas Pro 20"
+msgstr "Select the Kamvas Pro 20 display"
+
+msgid "Wybierz funkcję z listy. Skrót klawiaturowy odsłania pole przechwytywania. Kliknięcia myszy są krótkimi kliknięciami po zwolnieniu modyfikatorów, nie przeciąganiem. Wstecz i Dalej wysyłają boczne przyciski myszy. Zmiana monitora przechodzi kolejno przez aktywne ekrany i wszystkie monitory. Zmiana trybu pasków przełącza gotowe tryby, bez własnych skrótów i trybu Brak działania. Funkcje monitora i pasków wymagają działającego panelu w tle. Określone przez program jest dostępne tylko w trybie natywnym. W podglądzie kliknij Zmień przypisania, aby otworzyć zakładkę Przyciski na aktualnie wyświetlanej warstwie."
+msgstr "Choose a function from the list. Keyboard shortcut reveals the capture field. Mouse actions are brief clicks after modifiers are released, not dragging. Back and Forward send side mouse buttons. Monitor switching cycles through active displays and all monitors. Strip mode switching cycles through presets, excluding custom shortcuts and No action. Monitor and strip functions require the background session manager. Application defined is available only in native mode. In the assignment overview, open button configuration for the displayed layer."
+
+msgid "Wybierz plik lokalny"
+msgstr "Select a local file"
+
+msgid "Wybierz profil"
+msgstr "Select profile"
+
+msgid "Wybierz profil, aby od razu zastosować jego ustawienia. Niezapisane zmiany zostaną zastąpione."
+msgstr "Select a profile to apply its settings immediately. Unsaved changes will be replaced."
+
+msgid "Wybierz przycisk na schemacie, aby zmienić jego funkcję."
+msgstr "Select a button on the diagram to change its function."
+
+msgid "Wybrana warstwa:"
+msgstr "Selected layer:"
+
+msgid "Wyczyść pole"
+msgstr "Clear canvas"
+
+msgid "Wyeksportowano profil"
+msgstr "Profile exported"
+
+msgid "Wykonano przypisanie"
+msgstr "Assignment executed"
+
+msgid "Wykrywanie ekranów"
+msgstr "Display detection"
+
+msgid "Wymaga sprawdzenia praktycznego; przewijanie zamiast niepotwierdzonego gestu zoom."
+msgstr "Requires practical testing; scrolling instead of an unverified zoom gesture."
+
+msgid "Wypełnij"
+msgstr "Fill"
+
+msgid "Wytnij"
+msgstr "Cut"
+
+msgid "Wyłączony"
+msgstr "Disabled"
+
+msgid "Względne: przesunięcie"
+msgstr "Relative: movement"
+
+msgid "Wzorzec Inkscape 1.4"
+msgstr "Inkscape 1.4 template"
+
+msgid "Wzorzec ogólny"
+msgstr "General template"
+
+msgid "Węzły"
+msgstr "Nodes"
+
+msgid "Własne skróty"
+msgstr "Custom shortcuts"
+
+msgid "Własny ekran tabletu"
+msgstr "Tablet display"
+
+msgid "Włącz/wyłącz paski dotykowe"
+msgstr "Toggle touch strips"
+
+msgid "Zachowaj proporcje"
+msgstr "Keep aspect ratio"
+
+msgid "Zachowaj proporcje: zapobiega różnej skali ruchu w poziomie i pionie, gdy proporcje tabletu i przypisanego ekranu są inne. Bez tej opcji okrąg może stać się elipsą. Z opcją część powierzchni tabletu może pozostać niewykorzystana. Przy ekranie Kamvas 16:9 i mapowaniu na jego własny ekran zwykle nie trzeba jej włączać.\n\nTryb leworęczny: służy do zmiany orientacji współrzędnych, zwykle przy fizycznym obróceniu tabletu o 180°. Nie zamienia automatycznie funkcji wszystkich przycisków. Na ekranowym Kamvas zwykle pozostaw go wyłączony. Obsługa tej opcji zależy od GNOME i sterownika; nie została potwierdzona na GT1901."
+msgstr "Keep aspect ratio prevents unequal horizontal and vertical scaling when the tablet and display have different proportions. Without it a circle may become an ellipse; with it some tablet area may be unused. Usually unnecessary when mapping the 16:9 Kamvas to its own display.\n\nLeft-handed mode changes coordinate orientation, typically when rotating the tablet by 180°. It does not automatically swap all button functions. Usually leave it off on Kamvas. Support depends on GNOME and the driver and has not been confirmed on GT1901."
+
+msgid "Zachowuje ustawienia monitora i pióra; zmienia przyciski i paski"
+msgstr "Retains display and pen settings; changes buttons and strips"
+
+msgid "Zainstalowane usługi systemowe. Zamknięcie panelu nie zatrzymuje obsługi."
+msgstr "Installed system services. Closing the panel does not stop them."
+
+msgid "Zakończ pokaz"
+msgstr "End slideshow"
+
+msgid "Zakończ program"
+msgstr "Quit application"
+
+msgid "Zakreślacz"
+msgstr "Highlighter"
+
+msgid "Zamień"
+msgstr "Swap"
+
+msgid "Zamień kolory"
+msgstr "Swap colors"
+
+msgid "Zamień warstwy"
+msgstr "Swap layers"
+
+msgid "Zamień z warstwą:"
+msgstr "Swap with layer:"
+
+msgid "Zamknij"
+msgstr "Close"
+
+msgid "Zamknięcie ostatniego okna zwalnia proces graficzny. Menu → Zakończ program kończy panel, ale nie osobno uruchomione backendy."
+msgstr "Closing the last window releases the GUI process. Menu → Quit exits the panel but not independently running backends."
+
+msgid "Zapis ustawień"
+msgstr "Save settings"
+
+msgid "Zapisano aktywny profil"
+msgstr "Active profile saved"
+
+msgid "Zapisano profil: "
+msgstr "Profile saved: "
+
+msgid "Zapisano ustawienia pasków"
+msgstr "Strip settings saved"
+
+msgid "Zapisuj całe zestawy ustawień pod własnymi nazwami. Zmiany GNOME działają od razu; paski zapisz przyciskiem Zastosuj przed zapisaniem profilu."
+msgstr "Save complete sets of settings under your own names. GNOME changes apply immediately; apply strip settings before saving a profile."
+
+msgid "Zapisywanie, zmiana nazwy i usuwanie"
+msgstr "Saving, renaming and deleting"
+
+msgid "Zapisz"
+msgstr "Save"
+
+msgid "Zapisz bieżącą konfigurację w aktywnym profilu"
+msgstr "Save current settings in the active profile"
+
+msgid "Zapisz jako nowy profil"
+msgstr "Save as new profile"
+
+msgid "Zapisz nowy profil"
+msgstr "Save new profile"
+
+msgid "Zapisz raport"
+msgstr "Save report"
+
+msgid "Zapisz raport diagnostyczny"
+msgstr "Save diagnostic report"
+
+msgid "Zaprogramowane funkcje"
+msgstr "Assigned functions"
+
+msgid "Zarządzaj zapisanymi profilami"
+msgstr "Manage saved profiles"
+
+msgid "Zarządzanie profilami"
+msgstr "Profile management"
+
+msgid "Zastosować profil?"
+msgstr "Apply profile?"
+
+msgid "Zastosuj"
+msgstr "Apply"
+
+msgid "Zastosuj profil"
+msgstr "Apply profile"
+
+msgid "Zatrzymaj"
+msgstr "Stop"
+
+msgid "Zaznacz obiekt"
+msgstr "Select object"
+
+msgid "Zaznaczanie"
+msgstr "Selection"
+
+msgid "Zbieranie informacji…"
+msgstr "Collecting information…"
+
+msgid "Zmiany funkcji są stosowane na bieżąco"
+msgstr "Function changes apply immediately"
+
+msgid "Zmienia orientację współrzędnych, jeśli sprzęt i GNOME to obsługują."
+msgstr "Changes coordinate orientation if supported by hardware and GNOME."
+
+msgid "Zmień nazwę"
+msgstr "Rename"
+
+msgid "Zmień nazwę profilu"
+msgstr "Rename profile"
+
+msgid "Zmień przypisania przycisków"
+msgstr "Edit button assignments"
+
+msgid "Zmień przypisanie do monitora"
+msgstr "Switch monitor mapping"
+
+msgid "Zmień tryb pasków dotykowych"
+msgstr "Cycle touch strip mode"
+
+msgid "Zmień ustawienia aktywnego profilu"
+msgstr "Update active profile"
+
+msgid "Zmień ustawienia pasków"
+msgstr "Edit strip settings"
+
+msgid "Zmniejsz krycie"
+msgstr "Decrease opacity"
+
+msgid "Znajdź"
+msgstr "Find"
+
+msgid "Zwiększ krycie"
+msgstr "Increase opacity"
+
+msgid "Zwolniono panel"
+msgstr "Pad released"
+
+msgid "nie"
+msgstr "no"
+
+msgid "nie wykryto modułu"
+msgstr "module not detected"
+
+msgid "nieudostępniona"
+msgstr "unavailable"
+
+msgid "nieznana"
+msgstr "unknown"
+
+msgid "nieznane"
+msgstr "unknown"
+
+msgid "nieznany"
+msgstr "unknown"
+
+msgid "sterownik"
+msgstr "driver"
+
+msgid "tak"
+msgstr "yes"
+
+msgid "załadowany"
+msgstr "loaded"
+
+msgid "Środkowy przycisk myszy"
+msgstr "Middle mouse button"
+
+msgid "Żądanie zmiany profilu"
+msgstr "Profile change requested"
+
+msgid "• Przewijanie pionowe: dokumenty, strony WWW, listy.\n• Przewijanie poziome: szerokie arkusze Calc, osie czasu.\n• Powiększanie / pomniejszanie: wysyła Ctrl+kółko myszy; działa w programach obsługujących ten gest.\n• Rozmiar pędzla: wysyła klawisze [ i ]; przydatne np. w programach graficznych z takim przypisaniem.\n• Głośność: reguluje dźwięk systemowy.\n• Przełączanie kart: Ctrl+Tab i Ctrl+Shift+Tab, np. w przeglądarce.\n• Brak działania: paski nie wykonują żadnej funkcji.\n• Własne skróty: pozwalają przypisać dowolne obsługiwane kombinacje do obu kierunków ruchu."
+msgstr "• Vertical scrolling: documents, websites and lists.\n• Horizontal scrolling: wide Calc sheets and timelines.\n• Zoom: sends Ctrl+mouse wheel in applications supporting it.\n• Brush size: sends [ and ] in graphics applications with those bindings.\n• Volume: adjusts system audio.\n• Switch tabs: Ctrl+Tab and Ctrl+Shift+Tab, e.g. in browsers.\n• No action: disables strip actions.\n• Custom shortcuts: assign supported combinations to both directions."
+
+msgid "{count}/16 w warstwie"
+msgstr "{count}/16 in this layer"

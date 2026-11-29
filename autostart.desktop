@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Huion Tablet Manager
+Exec=/usr/bin/python3 /opt/huion-tablet-manager/huion-tablet-manager.py --background
+Terminal=false
+X-GNOME-Autostart-enabled=true

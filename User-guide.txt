@@ -1,0 +1,94 @@
+HUION TABLET MANAGER 1.0.0 — USER GUIDE
+
+1. Getting started
+Huion Tablet Manager configures the Kamvas Pro 20 (GT1901) in GNOME. Connect the video and USB cables. Run the panel as a regular user, without sudo. DIGImend and the original GNOME settings remain unchanged. Manage backends under Tablet, Device handling.
+
+2. Tablet — monitor selection
+A pen display is both a monitor and a pointing device. Monitor selection determines where the pen controls the pointer, not where the computer displays the image.
+
+• Tablet display: best for writing and drawing directly on the Kamvas. Click Assign.
+• Another monitor: use the Kamvas like a screenless tablet while looking at another screen.
+• All monitors: the tablet area can cover the entire desktop, making precise writing harder with side-by-side screens.
+
+With mirrored displays the difference may not be visible. Refresh monitors after changing connections.
+
+3. Mapping
+Additional options are under Show more settings.
+
+Pen mode (absolute): touching the upper-left corner moves the pointer to the upper-left corner of the assigned display. Lifting and placing the pen elsewhere moves the pointer to that position. This is the natural mode for writing and drawing.
+
+Mouse mode (relative): movement direction and distance matter rather than the contact position. Lift and reposition the pen to continue moving the pointer like a mouse. Mainly useful for screenless tablets; support on GT1901 has not been confirmed.
+
+Recommended for Kamvas: pen mode.
+
+4. Aspect ratio and orientation
+Keep aspect ratio prevents unequal horizontal and vertical scaling when the tablet and display have different proportions. Without it a circle may become an ellipse; with it some tablet area may be unused. Usually unnecessary when mapping the 16:9 Kamvas to its own display.
+
+Left-handed mode changes coordinate orientation, typically when rotating the tablet by 180°. It does not automatically swap all button functions. Usually leave it off on Kamvas. Support depends on GNOME and the driver and has not been confirmed on GT1901.
+
+5. Pen — pressure curve
+The horizontal axis represents input pressure and the vertical axis output pressure. The diagonal is linear: 50% input gives 50% output.
+
+A curve above the diagonal gives a stronger response to light pressure, useful for writing without pressing hard. Below the diagonal gives a gentler response for fine lines.
+
+Drag the two control points or enter coordinates from 0 to 100. They shape the curve rather than represent measured points. Changes are stored in GNOME; dragging is committed on release. Resetting to linear removes the correction.
+
+Draw lines in the test area with increasing pressure and observe thickness and percentage. The test shows pressure supplied by GNOME, not raw hardware readings. Other applications may apply their own brush curves.
+
+6. Pen — buttons
+The two side buttons can be assigned mouse functions, navigation, monitor switching or custom shortcuts, depending on GNOME support. Right click opens context menus; middle click often pans the canvas. Back and Forward are useful in browsers.
+
+Choose Custom shortcut, capture a combination and confirm with OK. Cancel keeps the previous shortcut. Changing the function itself takes effect immediately.
+
+7. Tablet buttons
+The layout matches the hardware: A–H on the left, I–P on the right, top to bottom. Click a button to assign a function. In native mode, Application defined leaves handling to the application; GNOME help shows system help; Switch monitor changes mapping; Custom shortcut sends a key combination.
+
+Examples: Ctrl+Z undo, Ctrl+S save, Ctrl+C copy, Ctrl+V paste, Escape cancel or exit a mode. Behavior depends on the active application. Function changes are immediate; confirm captured shortcuts with OK. OK closes the button dialog without reverting earlier changes.
+
+8. Strips — startup and settings
+Both strips send identical HID reports and share a configuration. Separate functions cannot currently be assigned to each strip.
+
+Start the backend from the Tablet tab. Alternatively, for unpacked files in Downloads, run:
+
+sudo python3 ~/Downloads/huion-strip-backend.py "${XDG_CONFIG_HOME:-$HOME/.config}/huion-tablet-manager/strips.json"
+
+Keep the terminal open; Ctrl+C stops the backend. USB reconnection is detected automatically.
+
+Enable strips controls action generation. Reverse direction swaps responses. Sensitivity 1–5 controls steps per finger movement, not sensor accuracy. Click Apply to save. Reset defaults saves factory settings immediately.
+
+9. Strips — preset functions
+• Vertical scrolling: documents, websites and lists.
+• Horizontal scrolling: wide Calc sheets and timelines.
+• Zoom: sends Ctrl+mouse wheel in applications supporting it.
+• Brush size: sends [ and ] in graphics applications with those bindings.
+• Volume: adjusts system audio.
+• Switch tabs: Ctrl+Tab and Ctrl+Shift+Tab, e.g. in browsers.
+• No action: disables strip actions.
+• Custom shortcuts: assign supported combinations to both directions.
+
+10. Strips — custom shortcuts in practice
+Choose Custom shortcuts, capture each direction, confirm with OK and click Apply. Positive and negative directions correspond to opposite finger movements; use Reverse direction if needed.
+
+Examples (positive / negative):
+• Ctrl+Z / Ctrl+Shift+Z — undo and redo, e.g. on a digital whiteboard.
+• Page Up / Page Down — previous and next slide or page scrolling.
+• Ctrl+Page Up / Ctrl+Page Down — switch Calc sheets.
+• Left / Right — seek in supported video players.
+• Super+Page Up / Super+Page Down — GNOME workspace switching if configured.
+• Graphics application shortcuts — brush opacity, canvas rotation or animation frames.
+
+Test shortcuts on the keyboard first. For repeated actions start with sensitivity 1 and short movements. Single-gesture mode performs one action per gesture. Automatic per-application profiles are not yet available.
+
+11. Troubleshooting and backups
+If the tablet does not respond, check USB (preferably a direct USB 3.0 port) and the connection status. If the pointer maps to the wrong display, refresh monitors and assign the tablet display. If strips fail, check that the backend is running, strips are enabled and Apply was clicked.
+
+Before the first GNOME settings change in each session, the panel saves a dconf backup in the directory shown in About. Strip configuration is stored separately in strips.json and is not included in the dconf backup. Automatic restoration is not yet available. Original GNOME panels remain available and share tablet settings.
+
+12. Extended button functions
+Choose a function from the list. Keyboard shortcut reveals the capture field. Mouse actions are brief clicks after modifiers are released, not dragging. Back and Forward send side mouse buttons. Monitor switching cycles through active displays and all monitors. Strip mode switching cycles through presets, excluding custom shortcuts and No action. Monitor and strip functions require the background session manager. Application defined is available only in native mode. In the assignment overview, open button configuration for the displayed layer.
+
+13. Settings profiles
+Profiles save tablet, pen, button and saved strip settings. Apply strip changes first, then expand Manage saved profiles under Tablet and choose Create in Save as new profile. Enter a name such as GIMP or LibreOffice. Save in Update active profile changes the active profile, not the selected list item. Rename and Delete affect the selected profile. Apply profile loads the selected profile after confirmation, replacing unsaved changes. Renaming preserves its identifier; deleting does not change current settings. Profiles are local in profiles.json. Import and export handle one JSON profile; importing does not activate it. Templates preserve monitor and pen settings and change buttons and strips. Preview A–P, strips and sources before creating. Shortcuts depend on application versions and should be tested. Save and Apply are disabled when there is nothing to change. Profile switching is available through the management layer.
+
+14. Strip layers and profile management
+The global layer is shared by all profiles. Assign profile switching there so you can always return. Swapping layers affects buttons and strips. In the overview, open button or strip configuration separately. Firefox may interpret scrolling with Shift held differently; Calc handles it correctly.
